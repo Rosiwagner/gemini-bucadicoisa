@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Serviços | Gemini BucaDiCoisa</title>
+  <meta name="description" content="Informática, obras, nutrição, reforço escolar, creche e crochê num só lugar. Cursos, loja e atendimento pelo WhatsApp.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="assets/img/logo.jpg">
+</head>
+<body>
+
+  <!-- CABEÇALHO -->
+  <header class="topo">
+    <div class="container">
+      <a href="index.html" class="marca">
+        <img src="assets/img/logo.jpg" alt="Logo Gemini BucaDiCoisa">
+        <span><strong>GEMINI</strong><small>BUCADICOISA</small></span>
+      </a>
+      <button class="menu-botao" aria-label="Abrir menu" aria-expanded="false">☰</button>
+      <ul class="menu">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="servicos.html" class="ativo">Serviços</a></li>
+        <li><a href="index.html#cursos">Aulas</a></li>
+        <li><a href="index.html#loja">Loja</a></li>
+        <li><a href="index.html#portfolio">Portfólio</a></li>
+        <li><a href="index.html#contato">Contato</a></li>
+      </ul>
+    </div>
+  </header>
+
+    <!-- CABEÇALHO DA PÁGINA -->
+  <section class="cabecalho-pagina">
+    <div class="container">
+      <h1>Nossos serviços</h1>
+      <p>Escolha a categoria e peça seu orçamento sem compromisso.</p>
+      <div class="filtros">
+        <button class="filtro ativo" data-filtro="todos">Todos</button>
+        <button class="filtro" data-filtro="informatica">Informática</button>
+        <button class="filtro" data-filtro="obras">Obras</button>
+        <button class="filtro" data-filtro="nutricao">Nutrição</button>
+        <button class="filtro" data-filtro="pedagogico">Pedagógico</button>
+        <button class="filtro" data-filtro="creche">Creche</button>
+        <button class="filtro" data-filtro="croche">Crochê</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- LISTA DE SERVIÇOS -->
+  <section class="secao secao-cinza">
+    <div class="container">
+    <article class="servico" id="informatica">
+      <div class="icone">💻</div>
+      <div>
+        <h2>Informática</h2>
+        <p>Seu computador lento, com vírus ou sem internet? A gente resolve, em casa, na empresa ou à distância.</p>
+        <ul>
+          <li>Formatação e instalação de programas</li>
+          <li>Remoção de vírus e limpeza</li>
+          <li>Montagem e upgrade de computadores</li>
+          <li>Redes e Wi-Fi</li>
+          <li>Suporte para pequenas empresas</li>
+        </ul>
+        <div class="acoes">
+          <a class="btn btn-whats" data-whats="Olá! Quero um orçamento de Informática.">Pedir orçamento</a>
+          <a class="btn btn-azul" data-whats="Olá! Quero agendar um serviço de Informática.">Agendar</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="servico" id="obras">
+      <div class="icone">🏗️</div>
+      <div>
+        <h2>Obras e construção</h2>
+        <p>Da pequena reforma à obra completa, com orçamento claro e equipe de confiança.</p>
+        <ul>
+          <li>Reformas e ampliações</li>
+          <li>Alvenaria, reboco e piso</li>
+          <li>Pintura</li>
+          <li>Elétrica e hidráulica</li>
+          <li>Acabamentos</li>
+        </ul>
+        <div class="acoes">
+          <a class="btn btn-whats" data-whats="Olá! Quero um orçamento de Obras e construção.">Pedir orçamento</a>
+          <a class="btn btn-azul" data-whats="Olá! Quero agendar um serviço de Obras e construção.">Agendar</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="servico" id="nutricao">
+      <div class="icone">🥗</div>
+      <div>
+        <h2>Nutrição</h2>
+        <p>Alimentação saudável que cabe na sua rotina, com acompanhamento de nutricionista.</p>
+        <ul>
+          <li>Consulta e avaliação nutricional</li>
+          <li>Plano alimentar personalizado</li>
+          <li>Reeducação alimentar e emagrecimento</li>
+          <li>Nutrição infantil</li>
+        </ul>
+        <div class="acoes">
+          <a class="btn btn-whats" data-whats="Olá! Quero um orçamento de Nutrição.">Pedir orçamento</a>
+          <a class="btn btn-azul" data-whats="Olá! Quero agendar um serviço de Nutrição.">Agendar</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="servico" id="pedagogico">
+      <div class="icone">📚</div>
+      <div>
+        <h2>Pedagógico e reforço escolar</h2>
+        <p>Apoio para a criança aprender com mais confiança e para a família acompanhar de perto.</p>
+        <ul>
+          <li>Reforço escolar</li>
+          <li>Alfabetização</li>
+          <li>Acompanhamento psicopedagógico</li>
+          <li>Orientação de estudos</li>
+        </ul>
+        <div class="acoes">
+          <a class="btn btn-whats" data-whats="Olá! Quero um orçamento de Pedagógico e reforço escolar.">Pedir orçamento</a>
+          <a class="btn btn-azul" data-whats="Olá! Quero agendar um serviço de Pedagógico e reforço escolar.">Agendar</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="servico" id="creche">
+      <div class="icone">🧸</div>
+      <div>
+        <h2>Creche e cuidado infantil</h2>
+        <p>Um lugar seguro e acolhedor para seu filho brincar, aprender e crescer enquanto você trabalha.</p>
+        <ul>
+          <li>Período integral e meio período</li>
+          <li>Atividades educativas e recreativas</li>
+          <li>Alimentação balanceada</li>
+        </ul>
+        <div class="acoes">
+          <a class="btn btn-whats" data-whats="Olá! Quero um orçamento de Creche e cuidado infantil.">Pedir orçamento</a>
+          <a class="btn btn-azul" data-whats="Olá! Quero agendar um serviço de Creche e cuidado infantil.">Agendar</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="servico" id="croche">
+      <div class="icone">🧶</div>
+      <div>
+        <h2>Crochê e artesanato</h2>
+        <p>Peças feitas à mão, com carinho, para presentear, decorar ou vestir.</p>
+        <ul>
+          <li>Peças sob encomenda</li>
+          <li>Roupas, bolsas e acessórios</li>
+          <li>Decoração e amigurumis</li>
+        </ul>
+        <div class="acoes">
+          <a class="btn btn-whats" data-whats="Olá! Quero um orçamento de Crochê e artesanato.">Pedir orçamento</a>
+          <a class="btn btn-azul" data-whats="Olá! Quero agendar um serviço de Crochê e artesanato.">Agendar</a>
+        </div>
+      </div>
+    </article>
+    </div>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer class="rodape" id="contato">
+    <div class="container">
+      <div class="colunas">
+        <div>
+          <a href="index.html" class="marca">
+            <img src="assets/img/logo.jpg" alt="">
+            <span><strong>GEMINI</strong><small>BUCADICOISA</small></span>
+          </a>
+          <p class="slogan">Qualidade, estilo e praticidade!</p>
+        </div>
+        <div>
+          <h4>Site</h4>
+          <ul>
+            <li><a href="servicos.html">Serviços</a></li>
+            <li><a href="index.html#cursos">Aulas</a></li>
+            <li><a href="index.html#loja">Loja</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contato</h4>
+          <ul>
+            <li><a data-whats>WhatsApp (91) 99289-3263</a></li>
+            <li><a href="https://instagram.com/geminibucadicoisa" target="_blank" rel="noopener">Instagram @geminibucadicoisa</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="direitos">© <span data-ano></span> Gemini BucaDiCoisa. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLUTUANTE -->
+  <a class="whats-flutuante" data-whats aria-label="Falar no WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7c-2 0-4-.5-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-1-2.2-1-.3-.2-.5-.2-.7.1l-1 1.3c-.2.2-.4.2-.7.1a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 2.1.9 3 1 4 .8.7-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5l-.6-.3z"/></svg>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
